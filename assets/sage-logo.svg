@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 80">
+  <g transform="translate(5 5)"><rect width="70" height="70" rx="16" fill="#15352a"/><path d="M35 10c-13 10-16 24-9 36 3 6 7 9 9 12 2-3 6-6 9-12 7-12 4-26-9-36z" fill="#dfeadf"/><path d="M35 19v31M35 32c-7-3-11-7-14-12M35 40c7-3 11-7 14-12" fill="none" stroke="#557c68" stroke-width="3" stroke-linecap="round"/></g>
+  <text x="88" y="38" font-family="Georgia,serif" font-size="34" font-weight="700" fill="#15352a">SAGE</text>
+  <text x="89" y="62" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="4" fill="#557c68">DANIŞMANLIK</text>
+</svg>
